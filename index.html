@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Love Story Babi❤️</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Background Music -->
+    <audio id="bgMusic" loop>
+        <source src="give me your forever.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    
+    <!-- Music Control Button -->
+    <div class="music-control" id="musicControl">
+        <i class="fas fa-music"></i>
+        <span class="music-text">Music: ON</span>
+    </div>
+
+    <!-- Video Background -->
+    <div class="video-background">
+        <video autoplay muted loop id="bgVideo">
+            <source src="bg.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+
+    <div class="container">
+        <!-- Page 1: Welcome -->
+        <div class="page active" id="page1">
+            <div class="content">
+                <div class="heart-bg"></div>
+                <h1 class="title">Hi Babi! 💕</h1>
+                <div class="story-content">
+                    <div class="image-placeholder">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <p class="story-text">
+                        This is a simple story of our relationship. 
+                        Kindly open and keep smiling while reading. 
+                        I love you! ❤️
+                    </p>
+                    <div class="welcome-hearts">
+                        <span>💖</span>
+                        <span>💕</span>
+                        <span>💝</span>
+                        <span>💗</span>
+                    </div>
+                    
+                    <!-- Touch Flower -->
+                    <div class="touch-flower-container">
+                        <div class="touch-flower" id="touchFlower">
+                            <div class="flower-center">🌸</div>
+                            <div class="flower-petals">
+                                <span>🌸</span>
+                                <span>🌸</span>
+                                <span>🌸</span>
+                                <span>🌸</span>
+                                <span>🌸</span>
+                                <span>🌸</span>
+                            </div>
+                        </div>
+                        <p class="touch-message">Touch the flower to start</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 2: Are You Ready -->
+        <div class="page" id="page2">
+            <div class="content">
+                <h1 class="title">Are You Ready, Babi? 😊</h1>
+                <div class="story-content">
+                    <div class="image-placeholder">
+                        <i class="fas fa-smile"></i>
+                    </div>
+                    <p class="story-text">
+                        Get ready to relive our beautiful journey together. 
+                        Every page holds a special memory of us. 
+                        Are you ready to start? 💕
+                    </p>
+                    <div class="ready-sparkles">
+                        <span>✨</span>
+                        <span>🌟</span>
+                        <span>💫</span>
+                        <span>⭐</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 3: First Sight -->
+        <div class="page" id="page3">
+            <div class="content">
+                <div class="heart-bg"></div>
+                <h1 class="title">First Sight</h1>
+                <div class="story-content">
+                    <div class="image-placeholder">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <p class="story-text">
+                        Naalala ko nuon, unang kita ko palang sayo, sobrang gandang ganda ako, hindi ako
+                        makapaniwala na napakaganda mo. Nahihiya ako, natutuliro, hindi ko alam anong gagawin ko. 
+                        Hinayaan ko nalang ang puso ko kusang kumilos
+                    </p>
+                    <div class="floating-hearts">
+                        <span>❤️</span>
+                        <span>💕</span>
+                        <span>💖</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 4: Chatting -->
+        <div class="page" id="page4">
+            <div class="content">
+                <h1 class="title">Chatting</h1>
+                <div class="story-content">
+                    <div class="image-placeholder">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <p class="story-text">
+                        First Conversation natin, grabe yun , sobrang natutuliro ako, pero 
+                        sobrang saya kasi natutunan kong maging masaya ulit. Maging masaya yung puso ko.
+                    </p>
+                    <div class="chat-bubbles">
+                        <div class="bubble left">Hello! 👋</div>
+                        <div class="bubble right">hi! 😊</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 5: Courting -->
+        <div class="page" id="page5">
+            <div class="content">
+                <h1 class="title">First Date pero sa Campo</h1>
+                <div class="story-content">
+                    <div class="image-placeholder">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <p class="story-text">
+                        Naalala ko yung nagkita tayo sa campo, nahihiya ako magpapicture sayo 
+                        gagi kasi ang ganda mo tapos mahinnhin, tapos ang ganda pa ng mata mo, 
+                        agh nasa sayo na lahat.
+                    </p>
+                    <div class="gifts">
+                        <div class="gift">🌹</div>
+                        <div class="gift">💝</div>
+                        <div class="gift">🎁</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 6: Thrilled with Love -->
+        <div class="page" id="page6">
+            <div class="content">
+                <h1 class="title">Thrilled with Love</h1>
+                <div class="story-content">
+                    <div class="image-placeholder">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="story-text">
+                        Underscribale lahat babi, kasi yung ganda mo, yung ganda ng mata mo, yung ganda ng puso mo, ayun ung panalo,
+                        palagi akong ngumingiti kasi andyan ka palagi para sakin.
+                    </p>
+                    <div class="sparkles">
+                        <span>✨</span>
+                        <span>⭐</span>
+                        <span>🌟</span>
+                        <span>💫</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 7: Fighting -->
+        <div class="page" id="page7">
+            <div class="content">
+                <h1 class="title">Fighting Against Each Other</h1>
+                <div class="story-content">
+                    <div class="image-placeholder">
+                        <i class="fas fa-cloud-rain"></i>
+                    </div>
+                    <p class="story-text">
+                        Lately alam ko nag-aaway tayo, alam ko lahat nang pangyayari sumusubok satin babi, alam ko nagaaway tayo,
+                        nagkatampuhan lately, nagkakamali, nagiging insensitive, nagtatago ng nararamdaman para hindi makasakit at 
+                        hindi nagkakaunawaan, pero babi pagsubok lang to mahal, kakayanin natin lahat hanggang forever mahal sana samahan moko.  
+                    </p>
+                    <div class="storm">
+                        <div class="rain">🌧️</div>
+                        <div class="rain">⚡</div>
+                        <div class="rain">🌩️</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 8: Apologizing -->
+        <div class="page" id="page8">
+            <div class="content">
+                <h1 class="title">Apologizing</h1>
+                <div class="story-content">
+                    <div class="image-placeholder">
+                        <i class="fas fa-dove"></i>
+                    </div>
+                    <p class="story-text">
+                        Babi, leah, mahal ko, binibini ko, sorry sa mga nagawa kong pagkakamali, alam ko rin may pagkakamali ka pero tao lang tayo, 
+                        nagkakamali tayo mahal e, sana yung mga pagkakamali na yun mahal maging aral satin at maging dahilan para mas maging matatag tayo. kasi mahal kita sobra!
+                    </p>
+                    <div class="peace-symbols">
+                        <span>🕊️</span>
+                        <span>🤝</span>
+                        <span>💝</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 9: Second Chance -->
+        <div class="page" id="page9">
+            <div class="content">
+                <h1 class="title">Thankyou for reading mahal</h1>
+                <div class="story-content">
+                    <div class="image-placeholder">
+                        <i class="fas fa-sun"></i>
+                    </div>
+                    <p class="story-text">
+                        Gagawin ko lahat, para mabalik yung nararamdaman mo, mabalik yung tayo. mahal na mahal kita babi!
+                    </p>
+                    <div class="sunrise">
+                        <div class="sun">☀️</div>
+                        <div class="rainbow">🌈</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 10: Can I Court You Again -->
+        <div class="page" id="page10">
+            <div class="content">
+                <h1 class="title">end na to ha bat ka andito?</h1>
+                <div class="story-content">
+                    <div class="image-placeholder">
+                        <i class="fas fa-ring"></i>
+                    </div>
+                    <p class="story-text">
+                        babs wala na dito
+                    </p>
+                    <div class="rings">
+                        <div class="ring">💍</div>
+                        <div class="ring">💎</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 11: Final Question -->
+        <div class="page" id="page11">
+            <div class="content">
+                <h1 class="title">Can I Court You Again, Babi?</h1>
+                <div class="story-content">
+                    <div class="image-placeholder">
+                        <i class="fas fa-heart-broken"></i>
+                    </div>
+                    <p class="story-text">
+                        Sa pannibagong kabanata ng ating pagmamahalan, sana mapagbigyan mo ako maging kasama mo ulit sa hirap at ginhawa. Are you willing to take a risk again?
+                    </p>
+                    <div class="final-hearts">
+                        <div class="big-heart">💖</div>
+                        <div class="question">Will you?</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="navigation">
+            <button class="nav-btn prev-btn" id="prevBtn">
+                <i class="fas fa-chevron-left"></i> Previous
+            </button>
+            <div class="page-indicator">
+                <span id="currentPage">1</span> / <span id="totalPages">11</span>
+            </div>
+            <button class="nav-btn next-btn" id="nextBtn">
+                Next <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
